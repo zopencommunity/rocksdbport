@@ -1,5 +1,5 @@
 # bump: rocksdb-version /ROCKSDB_VERSION="(.*)"/ https://github.com/facebook/rocksdb.git|semver:*
-ROCKSDB_VERSION="11.13.2"
+ROCKSDB_VERSION="11.14.0"
 
 ###
 ### Build control file for the rocksdb port
